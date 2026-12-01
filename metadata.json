@@ -1,0 +1,6 @@
+{
+  "name": "Burleson Monuments",
+  "description": "Custom granite memorials, hand-guided engraving, and enduring stonecraft in Burleson, Texas since 1970.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
